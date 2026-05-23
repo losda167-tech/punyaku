@@ -1,0 +1,309 @@
+/* =========================
+   GLOBAL TRANSITION
+========================= */
+
+body,
+.sidebar,
+.navbar,
+.container,
+.card,
+.table-container,
+.quick-action,
+input,
+textarea,
+select,
+table,
+th,
+td,
+button,
+a{
+    transition:0.3s;
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light-mode{
+    background:#f1f5f9 !important;
+    color:#0f172a !important;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+body.light-mode .sidebar{
+    background:#ffffff !important;
+    border-right:1px solid #dbeafe !important;
+}
+
+body.light-mode .sidebar h2{
+    color:#0f172a !important;
+}
+
+body.light-mode .sidebar a{
+    background:linear-gradient(
+        135deg,
+        #e0f2fe,
+        #bfdbfe
+    ) !important;
+
+    color:#0f172a !important;
+
+    border:1px solid #cbd5e1 !important;
+}
+
+body.light-mode .sidebar a:hover{
+    background:linear-gradient(
+        135deg,
+        #bfdbfe,
+        #93c5fd
+    ) !important;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+body.light-mode .navbar{
+    background:#ffffff !important;
+    border-bottom:1px solid #dbeafe !important;
+}
+
+body.light-mode .navbar .title{
+    color:#0f172a !important;
+}
+
+body.light-mode .navbar .info{
+    color:#475569 !important;
+}
+
+/* =========================
+   CONTAINER / CARD
+========================= */
+
+body.light-mode .container,
+body.light-mode .main,
+body.light-mode .content,
+body.light-mode .card,
+body.light-mode .table-container,
+body.light-mode .quick-action,
+body.light-mode .greeting,
+body.light-mode .form-container,
+body.light-mode .header,
+body.light-mode .search-card,
+body.light-mode .table-card{
+    background:#ffffff !important;
+    color:#0f172a !important;
+    border-color:#dbeafe !important;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode h4,
+body.light-mode h5,
+body.light-mode h6{
+    color:#0f172a !important;
+}
+
+/* =========================
+   PARAGRAPH & LABEL
+========================= */
+
+body.light-mode p,
+body.light-mode label,
+body.light-mode .small{
+    color:#475569 !important;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+body.light-mode table{
+    background:#ffffff !important;
+}
+
+body.light-mode th{
+    background:#eff6ff !important;
+    color:#334155 !important;
+}
+
+body.light-mode td{
+    color:#0f172a !important;
+    border-bottom:1px solid #e2e8f0 !important;
+}
+
+body.light-mode tr:nth-child(even){
+    background:#f8fafc !important;
+}
+
+body.light-mode tr:hover{
+    background:#eff6ff !important;
+}
+
+/* =========================
+   INPUT
+========================= */
+
+body.light-mode input,
+body.light-mode textarea,
+body.light-mode select{
+    background:#ffffff !important;
+    color:#0f172a !important;
+    border:1px solid #cbd5e1 !important;
+}
+
+body.light-mode input::placeholder,
+body.light-mode textarea::placeholder{
+    color:#94a3b8 !important;
+}
+
+/* =========================
+   THEME BUTTON
+========================= */
+
+body.light-mode .theme-btn,
+body.light-mode .theme-toggle{
+    background:#ffffff !important;
+    color:#0f172a !important;
+    border:1px solid #cbd5e1 !important;
+}
+
+/* =========================
+   DASHBOARD BUTTON
+========================= */
+
+body.light-mode .btn-dashboard{
+    background:#1e293b !important;
+    color:#ffffff !important;
+}
+
+body.light-mode .btn-dashboard:hover{
+    background:#334155 !important;
+}
+
+/* =========================
+   ADD BUTTON
+========================= */
+
+body.light-mode .btn-add{
+    background:#2563eb !important;
+    color:#ffffff !important;
+}
+
+body.light-mode .btn-add:hover{
+    background:#1d4ed8 !important;
+}
+
+/* =========================
+   SEARCH BUTTON
+========================= */
+
+body.light-mode .btn-search{
+    background:#2563eb !important;
+    color:#ffffff !important;
+}
+
+body.light-mode .btn-search:hover{
+    background:#1d4ed8 !important;
+}
+
+/* =========================
+   RESET BUTTON
+========================= */
+
+body.light-mode .btn-reset{
+    background:#e5e7eb !important;
+    color:#111827 !important;
+}
+
+body.light-mode .btn-reset:hover{
+    background:#d1d5db !important;
+}
+
+/* =========================
+   BADGE
+========================= */
+
+body.light-mode .badge{
+    background:#dbeafe !important;
+    color:#1d4ed8 !important;
+}
+
+/* =========================
+   TOP SCROLL
+========================= */
+
+.top-scroll{
+    background:#0f172a;
+}
+
+.top-scroll::-webkit-scrollbar{
+    height:10px;
+}
+
+.top-scroll::-webkit-scrollbar-thumb{
+    background:#334155;
+    border-radius:20px;
+}
+
+.top-scroll::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+/* LIGHT MODE */
+
+body.light-mode .top-scroll{
+    background:#e2e8f0 !important;
+}
+
+body.light-mode .top-scroll::-webkit-scrollbar-thumb{
+    background:#94a3b8;
+}
+
+body.light-mode .top-scroll::-webkit-scrollbar-track{
+    background:#e2e8f0;
+}/* =========================
+   SCROLLBAR GLOBAL DARK/LIGHT
+========================= */
+
+/* DARK MODE */
+
+::-webkit-scrollbar{
+    width:10px;
+    height:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#334155;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#475569;
+}
+
+/* LIGHT MODE */
+
+body.light-mode ::-webkit-scrollbar-track{
+    background:#e2e8f0;
+}
+
+body.light-mode ::-webkit-scrollbar-thumb{
+    background:#94a3b8;
+}
+
+body.light-mode ::-webkit-scrollbar-thumb:hover{
+    background:#64748b;
+}
